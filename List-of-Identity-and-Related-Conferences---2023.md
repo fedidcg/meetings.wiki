@@ -25,6 +25,7 @@
   * Internet2 TechEx (Minneapolis) 18-21 September
 
 # October 2023
+  * [Authenticate](https://authenticatecon.com/) (San Diego) 16-20 October
 
 # November 2023
   * IETF 118 (Prague) 4-10 November
