@@ -1,0 +1,32 @@
+# February 2023
+ * [FedCM/EDU hackathon](https://events.geant.org/event/1379/) (SF Bay area) 28 February - 1 March
+
+# March 2023
+  * [IETF 116](https://www.ietf.org/how/meetings/116/) (Yokohama)25-31 March
+
+# April 2023
+  * [IIW XXXVI](https://internetidentityworkshop.com/) (SF Bay area) 18-20 April
+
+# May 2023
+  * [Internet2 Community Exchange](https://internet2.edu/2023-internet2-community-exchange/) (Atlanta) 8-11 May
+  * [European Identity & Cloud (EIC) conference](https://www.kuppingercole.com/events/eic2023) (Berlin) 9-12 May
+  * [Identiverse](https://identiverse.com/) (Las Vegas) 30 May - 2 June
+
+# June 2023
+  * [TNC 2023](https://tnc23.geant.org/) (Tirana, Albania) 5-9 June
+
+# July 2023
+  * [IETF 117](https://www.ietf.org/how/meetings/117/) (San Francisco) 24-28 July
+
+# August 2023
+
+# September 2023
+  * [W3C TPAC](https://www.w3.org/wiki/TPAC/2023) (Sevilla, Spain) 11-15 September
+  * Internet2 TechEx (Minneapolis) 18-21 September
+
+# October 2023
+
+# November 2023
+  * IETF 118 (Prague) 4-10 November
+
+# December 2023
