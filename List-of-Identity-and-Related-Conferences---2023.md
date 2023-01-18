@@ -14,6 +14,7 @@
 
 # June 2023
   * [TNC 2023](https://tnc23.geant.org/) (Tirana, Albania) 5-9 June
+  * [Identity Week Europe](https://identityweek.net/events/) (Amsterdam) 13-14 June
 
 # July 2023
   * [IETF 117](https://www.ietf.org/how/meetings/117/) (San Francisco) 24-28 July
@@ -25,9 +26,11 @@
   * Internet2 TechEx (Minneapolis) 18-21 September
 
 # October 2023
+  * [Identity Week America](https://www.terrapinn.com/exhibition/identity-week-america/index.stm) (Washington, DC) 3-4 October
   * [Authenticate](https://authenticatecon.com/) (San Diego) 16-20 October
 
 # November 2023
   * IETF 118 (Prague) 4-10 November
+  * [Identity Week Asia](https://identityweek.net/events/) (Singapore) 7-8 November
 
 # December 2023
