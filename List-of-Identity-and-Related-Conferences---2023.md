@@ -6,6 +6,7 @@
 
 # April 2023
   * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit) (Washington, DC) 4-5 April
+  * OIDF Workshop (SF Bay area) 17 April
   * [IIW XXXVI](https://internetidentityworkshop.com/) (SF Bay area) 18-20 April
 
 # May 2023
