@@ -29,7 +29,7 @@
 
 # October 2023
   * [Identity Week America](https://www.terrapinn.com/exhibition/identity-week-america/index.stm) (Washington, DC) 3-4 October
-  * [IIW](https://internetidentityworkshop.com/) (Mountain View, California) October 10 – October 12
+  * [IIW](https://internetidentityworkshop.com/) (Mountain View, California) 10-12 October
   * [Authenticate](https://authenticatecon.com/) (San Diego) 16-20 October
 
 # November 2023
