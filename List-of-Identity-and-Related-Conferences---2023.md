@@ -22,6 +22,7 @@
   * [IETF 117](https://www.ietf.org/how/meetings/117/) (San Francisco) 24-28 July
 
 # August 2023
+  * [OAuth Security Workshop](https://oauth.secworkshop.events/) (London, UK) 22-24 August
 
 # September 2023
   * [W3C TPAC](https://www.w3.org/wiki/TPAC/2023) (Sevilla, Spain) 11-15 September
