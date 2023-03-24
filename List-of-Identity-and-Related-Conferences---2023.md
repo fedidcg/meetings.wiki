@@ -8,6 +8,7 @@
   * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit) (Washington, DC) 4-5 April
   * [OIDF Workshop](https://openid.net/2023/03/17/registration-workshop-at-microsoft/) (Mountain View, California) 17 April
   * [IIW XXXVI](https://internetidentityworkshop.com/) (Mountain View, California) 18-20 April
+  * [Defense Strategies Institute Identity Management Symposium](https://identitymanagement.dsigroup.org/) (National Harbor, Maryland) 19-20 April
 
 # May 2023
   * [Internet2 Community Exchange](https://internet2.edu/2023-internet2-community-exchange/) (Atlanta) 8-11 May
