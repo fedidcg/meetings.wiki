@@ -6,7 +6,7 @@
 
 # April 2023
   * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit) (Washington, DC) 4-5 April
-  * [Identity North Spring Symposium](https://www.identitynorth.ca/events/spring2023/) (virtual) 12-13 April
+  * [IdentityNORTH Spring Symposium](https://www.identitynorth.ca/events/spring2023/) (virtual) 12-13 April
   * [OIDF Workshop](https://openid.net/2023/03/17/registration-workshop-at-microsoft/) (Mountain View, California) 17 April
   * [IIW XXXVI](https://internetidentityworkshop.com/) (Mountain View, California) 18-20 April
   * [Defense Strategies Institute Identity Management Symposium](https://identitymanagement.dsigroup.org/) (National Harbor, Maryland) 19-20 April
@@ -20,6 +20,7 @@
 
 # June 2023
   * [TNC 2023](https://tnc23.geant.org/) (Tirana, Albania) 5-9 June
+  * [dentityNORTH Annual Summit 2023](https://www.identitynorth.ca/events/annual2023/) (Toronto, Canada) 7-8 June
   * [Identity Week Europe](https://identityweek.net/events/) (Amsterdam) 13-14 June
 
 # July 2023
