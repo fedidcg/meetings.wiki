@@ -20,7 +20,7 @@
 
 # June 2023
   * [TNC 2023](https://tnc23.geant.org/) (Tirana, Albania) 5-9 June
-  * [dentityNORTH Annual Summit 2023](https://www.identitynorth.ca/events/annual2023/) (Toronto, Canada) 7-8 June
+  * [IdentityNORTH Annual Summit 2023](https://www.identitynorth.ca/events/annual2023/) (Toronto, Canada) 7-8 June
   * [Identity Week Europe](https://identityweek.net/events/) (Amsterdam) 13-14 June
 
 # July 2023
