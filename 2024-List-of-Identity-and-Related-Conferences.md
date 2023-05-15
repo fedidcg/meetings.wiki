@@ -3,6 +3,7 @@
 # February 2024
 
 # March 2024
+  * Gartner Identity & Access Management Summit (London, UK), 4-5 March
   * IETF 119 (location TBD (Asia)), 16-22 March
 
 # April 2024
