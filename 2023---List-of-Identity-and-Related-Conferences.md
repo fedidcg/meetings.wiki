@@ -37,7 +37,7 @@
 # October 2023
   * [Identity Week America](https://www.terrapinn.com/exhibition/identity-week-america/index.stm) (Washington, DC) 3-4 October
   * [IIW](https://internetidentityworkshop.com/) (Mountain View, California) 10-12 October
-  * eduGAIN Town Hall and REFEDS (Stockholm) 9-12 October
+  * [eduGAIN Town Hall and REFEDS](https://wiki.geant.org/display/eduGAIN/eduGAIN+and+REFEDS+Town+Hall+2023) (Stockholm) 10-11 October
   * [Authenticate](https://authenticatecon.com/) (San Diego) 16-20 October
 
 # November 2023
