@@ -1,4 +1,5 @@
 # January 2024
+  * Trust and Internet Identity Meeting Europe (TIIME) (Copenhagen), 30 January - 1 February
 
 # February 2024
 
