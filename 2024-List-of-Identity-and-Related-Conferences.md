@@ -1,21 +1,33 @@
 # January 2024
-  * Trust and Internet Identity Meeting Europe (TIIME) (Copenhagen), 30 January - 1 February
+  * Trust and Internet Identity Meeting Europe (TIIME; Research & Education) (Copenhagen, DK), 30 January - 1 February
 
 # February 2024
 
 # March 2024
   * [Gartner Identity & Access Management Summit](https://www.gartner.com/en/conferences/emea/identity-access-management-uk/featured-topics/user-authentication) (London, UK), 4-5 March
-  * Internet2 Community Exchange (location TBC), 4-7 March
+  * Internet2 Community Exchange (Chicago, US), 4-7 March
   * IETF 119 (location TBD (Asia)), 16-22 March
 
 # April 2024
+  * IIWXXXVIII Spring 2024 (Mountain View, US), (exact dates TBD)
 
 # May 2024
-  * Identiverse (location TBC), 28-31 May
+  * Identiverse (Las Vegas, US), 28-31 May
 
 # June 2024
   * EIC (Berlin), 4-7 June
-  * TNC24 (location TBC), 11-14 June
+  * TNC24 (Rennes, France), 11-14 June
 
 # July 2024
   * IETF 120 (Vancouver, BC), 20-26 July
+
+# August 2024
+
+# September 2024
+
+# October 2024
+
+# November 2024
+  * IETF 121 (Dublin, IE), 2-8 November
+
+# December 2024
