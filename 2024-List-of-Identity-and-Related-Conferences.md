@@ -12,11 +12,11 @@
   * IIWXXXVIII Spring 2024 (Mountain View, US), (exact dates TBD)
 
 # May 2024
-  * Identiverse (Las Vegas, US), 28-31 May
+  * [Identiverse](https://identiverse.com/) (Las Vegas, US), 28-31 May
 
 # June 2024
-  * EIC (Berlin), 4-7 June
-  * TNC24 (Rennes, France), 11-14 June
+  * [EIC](https://www.kuppingercole.com/events/eic2024) (Berlin), 4-7 June
+  * [TNC24](https://tnc24.geant.org/) (Rennes, France), 11-14 June
 
 # July 2024
   * IETF 120 (Vancouver, BC), 20-26 July
