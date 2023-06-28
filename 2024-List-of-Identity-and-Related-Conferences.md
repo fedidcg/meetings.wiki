@@ -26,6 +26,7 @@
 # September 2024
 
 # October 2024
+  * [EDUCAUSE](https://www.educause.edu/) (San Antonio, Texas, US), 21-24 October
 
 # November 2024
   * IETF 121 (Dublin, IE), 2-8 November
