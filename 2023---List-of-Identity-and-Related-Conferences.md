@@ -33,6 +33,7 @@
 # September 2023
   * [W3C TPAC](https://www.w3.org/wiki/TPAC/2023) (Sevilla, Spain) 11-15 September
   * [Internet2 TechEx](https://internet2.edu/2023-internet2-technology-exchange/) (Minneapolis) 18-21 September
+  * [OIX IdentityTrust Conference 2023](https://openidentityexchange.org/networks/87/events.html?id=7780) (London, UK) 28 September
 
 # October 2023
   * [Identity Week America](https://www.terrapinn.com/exhibition/identity-week-america/index.stm) (Washington, DC) 3-4 October
