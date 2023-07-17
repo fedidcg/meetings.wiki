@@ -1,5 +1,5 @@
 # January 2024
-  * Trust and Internet Identity Meeting Europe (TIIME; Research & Education) (Copenhagen, DK), 30 January - 1 February
+  * [Trust and Internet Identity Meeting Europe](https://tiime-unconference.eu/) (TIIME; Research & Education) (Copenhagen, DK), 30 January - 1 February
 
 # February 2024
 
