@@ -9,9 +9,10 @@
   * IETF 119 (Brisbane, AU), 16-22 March
 
 # April 2024
-  * IIWXXXVIII Spring 2024 (Mountain View, US), (exact dates TBD)
+  * IIWXXXVIII Spring 2024 (Mountain View, US), 16-18 April
 
 # May 2024
+  * RSA Conference (San Francisco, US), 6-9 May
   * [Identiverse](https://identiverse.com/) (Las Vegas, US), 28-31 May
 
 # June 2024
