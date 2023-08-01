@@ -33,3 +33,4 @@
   * IETF 121 (Dublin, IE), 2-8 November
 
 # December 2024
+  * Internet2 TechEx (TBD), (sometime in December)
