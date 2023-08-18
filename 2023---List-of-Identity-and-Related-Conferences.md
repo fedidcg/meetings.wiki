@@ -42,7 +42,7 @@
   * [Authenticate](https://authenticatecon.com/) (San Diego) 16-20 October
 
 # November 2023
-  * IETF 118 (Prague) 4-10 November
+  * [IETF 118](https://www.ietf.org/how/meetings/118/) (Prague) 4-10 November
   * [Identity Week Asia](https://identityweek.net/events/) (Singapore) 7-8 November
 
 # December 2023
