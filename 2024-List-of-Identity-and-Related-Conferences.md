@@ -25,6 +25,7 @@
 # August 2024
 
 # September 2024
+  * TPAC 2024 (Anaheim, California, US), 23-27 September
 
 # October 2024
   * [EDUCAUSE](https://www.educause.edu/) (San Antonio, Texas, US), 21-24 October
