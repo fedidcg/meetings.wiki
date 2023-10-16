@@ -6,10 +6,10 @@
 # March 2024
   * [Gartner Identity & Access Management Summit](https://www.gartner.com/en/conferences/emea/identity-access-management-uk/featured-topics/user-authentication) (London, UK), 4-5 March
   * Internet2 Community Exchange (Chicago, US), 4-7 March
-  * IETF 119 (Brisbane, AU), 16-22 March
+  * [IETF 119](https://www.ietf.org/how/meetings/119/) (Brisbane, AU), 16-22 March
 
 # April 2024
-  * IIWXXXVIII Spring 2024 (Mountain View, US), 16-18 April
+  * [IIW XXXVIII](https://internetidentityworkshop.com/) Spring 2024 (Mountain View, US), 16-18 April
 
 # May 2024
   * RSA Conference (San Francisco, US), 6-9 May
@@ -29,6 +29,7 @@
 
 # October 2024
   * [EDUCAUSE](https://www.educause.edu/) (San Antonio, Texas, US), 21-24 October
+  * [IIW XXXVIX](https://internetidentityworkshop.com/) Fall 2024 (Mountain View, US), 29-31 October
 
 # November 2024
   * IETF 121 (Dublin, IE), 2-8 November
