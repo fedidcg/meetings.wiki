@@ -28,8 +28,9 @@
   * TPAC 2024 (Anaheim, California, US), 23-27 September
 
 # October 2024
+  * [Authenticate](https://www.authenticatecon.com) (Carlsbad, California, US), 14-16 October
   * [EDUCAUSE](https://www.educause.edu/) (San Antonio, Texas, US), 21-24 October
-  * [IIW XXXVIX](https://internetidentityworkshop.com/) Fall 2024 (Mountain View, US), 29-31 October
+  * [IIW XXXVIX](https://internetidentityworkshop.com/) Fall 2024 (Mountain View, California, US), 29-31 October
 
 # November 2024
   * IETF 121 (Dublin, IE), 2-8 November
