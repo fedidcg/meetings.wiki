@@ -12,7 +12,7 @@
   * [IIW XXXVIII](https://internetidentityworkshop.com/) Spring 2024 (Mountain View, US), 16-18 April
 
 # May 2024
-  * RSA Conference (San Francisco, US), 6-9 May
+  * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 6-9 May
   * [Identiverse](https://identiverse.com/) (Las Vegas, US), 28-31 May
 
 # June 2024
