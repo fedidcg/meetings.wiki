@@ -5,7 +5,7 @@
 
 # March 2024
   * [Gartner Identity & Access Management Summit](https://www.gartner.com/en/conferences/emea/identity-access-management-uk/featured-topics/user-authentication) (London, UK), 4-5 March
-  * Internet2 Community Exchange (Chicago, US), 4-7 March
+  * [Internet2 Community Exchange](https://internet2.edu/2024-internet2-community-exchange/) (Chicago, US), 4-7 March
   * [IETF 119](https://www.ietf.org/how/meetings/119/) (Brisbane, AU), 16-22 March
 
 # April 2024
