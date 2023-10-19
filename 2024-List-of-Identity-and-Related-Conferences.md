@@ -23,6 +23,7 @@
   * IETF 120 (Vancouver, BC), 20-26 July
 
 # August 2024
+  * [Blackhat](https://www.blackhat.com/upcoming.html) (Las Vegas, Nevada, US), 3-8 August
 
 # September 2024
   * TPAC 2024 (Anaheim, California, US), 23-27 September
