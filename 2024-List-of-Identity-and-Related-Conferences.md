@@ -9,6 +9,7 @@
   * [IETF 119](https://www.ietf.org/how/meetings/119/) (Brisbane, AU), 16-22 March
 
 # April 2024
+  * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit/) (Washington, DC, US), 1-4 April 
   * [IIW XXXVIII](https://internetidentityworkshop.com/) Spring 2024 (Mountain View, US), 16-18 April
 
 # May 2024
