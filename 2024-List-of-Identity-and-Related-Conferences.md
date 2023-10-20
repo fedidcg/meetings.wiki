@@ -38,4 +38,5 @@
   * IETF 121 (Dublin, IE), 2-8 November
 
 # December 2024
-  * Internet2 TechEx (TBD), (sometime in December)
+  * Internet2 TechEx (Boston, Massachusets, US), 9-12 December
+  * [Gartner IAM](https://www.gartner.com/en/conferences/na/identity-access-management-us/agenda), (Grapevine, Texas, US), 9-11 December
