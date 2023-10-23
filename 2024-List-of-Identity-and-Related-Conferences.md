@@ -14,6 +14,7 @@
 
 # May 2024
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 6-9 May
+  * [ID4Africa](https://id4africaevents.com/) (Cape Town, South Africa), 21-24 May
   * [Identiverse](https://identiverse.com/) (Las Vegas, US), 28-31 May
 
 # June 2024
@@ -25,6 +26,7 @@
 
 # August 2024
   * [Blackhat](https://www.blackhat.com/upcoming.html) (Las Vegas, Nevada, US), 3-8 August
+  * [DefCon 33](https://forum.defcon.org/node/247438) (Las Vegas, Nevada, US) 8-11 August
 
 # September 2024
   * TPAC 2024 (Anaheim, California, US), 23-27 September
