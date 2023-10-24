@@ -20,6 +20,7 @@
 # June 2024
   * [EIC](https://www.kuppingercole.com/events/eic2024) (Berlin), 4-7 June
   * [TNC24](https://tnc24.geant.org/) (Rennes, France), 11-14 June
+  * [Open Identity Summit](http://openidentity.eu/) (Porto, Portugal), 20-21 June
 
 # July 2024
   * IETF 120 (Vancouver, BC), 20-26 July
