@@ -1,4 +1,5 @@
 # January 2024
+  * [OpenID Summit Tokyo 2024](https://www.openid.or.jp/summit/2024/en/) (Tokyo, Japan), 19 January
   * [Trust and Internet Identity Meeting Europe](https://tiime-unconference.eu/) (TIIME; Research & Education) (Copenhagen, DK), 30 January - 1 February
 
 # February 2024
