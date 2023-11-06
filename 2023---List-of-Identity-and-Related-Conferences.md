@@ -44,5 +44,6 @@
 # November 2023
   * [IETF 118](https://www.ietf.org/how/meetings/118/) (Prague) 4-10 November
   * [Identity Week Asia](https://identityweek.net/events/) (Singapore) 7-8 November
+  * [Future Identity Festival](https://thefutureidentity.com/events/future-identity-festival/) (London, UK) 13-14 November
 
 # December 2023
