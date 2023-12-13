@@ -1,4 +1,5 @@
 # January 2024
+  * [Chrysalis](https://techvisionresearch.com/chrysalis-iv/) (virtual), 16-17 January
   * [OpenID Summit Tokyo 2024](https://www.openid.or.jp/summit/2024/en/) (Tokyo, Japan), 19 January
   * [Trust and Internet Identity Meeting Europe](https://tiime-unconference.eu/) (TIIME; Research & Education) (Copenhagen, DK), 30 January - 1 February
 
