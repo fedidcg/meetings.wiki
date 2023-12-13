@@ -37,6 +37,7 @@
 # October 2024
   * [Authenticate](https://www.authenticatecon.com) (Carlsbad, California, US), 14-16 October
   * [EDUCAUSE](https://www.educause.edu/) (San Antonio, Texas, US), 21-24 October
+  * [Identity Week Asia](https://www.terrapinn.com/exhibition/identity-week-asia/index.stm) (Singapore), 22-23 October
   * [IIW XXXVIX](https://internetidentityworkshop.com/) Fall 2024 (Mountain View, California, US), 29-31 October
 
 # November 2024
