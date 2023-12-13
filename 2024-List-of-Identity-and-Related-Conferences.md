@@ -31,6 +31,7 @@
   * [DefCon 33](https://forum.defcon.org/node/247438) (Las Vegas, Nevada, US) 8-11 August
 
 # September 2024
+  * [Identity Week America](https://www.terrapinn.com/exhibition/identity-week-america/index.stm), 11-12 September
   * TPAC 2024 (Anaheim, California, US), 23-27 September
 
 # October 2024
