@@ -20,6 +20,7 @@
 
 # June 2024
   * [EIC](https://www.kuppingercole.com/events/eic2024) (Berlin), 4-7 June
+  * [Identity Week](https://www.terrapinn.com/exhibition/identity-week/index.stm) (Amsterdam), 11-12 June
   * [TNC24](https://tnc24.geant.org/) (Rennes, France), 11-14 June
   * [Open Identity Summit](http://openidentity.eu/) (Porto, Portugal), 20-21 June
 
