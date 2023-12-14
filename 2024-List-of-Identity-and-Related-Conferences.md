@@ -12,12 +12,14 @@
 
 # April 2024
   * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit/) (Washington, DC, US), 1-4 April 
+  * [IAM Tech Day](https://iamtechday.org/) (Sao Paulo, BR), 10 April
   * [IIW XXXVIII](https://internetidentityworkshop.com/) Spring 2024 (Mountain View, US), 16-18 April
 
 # May 2024
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 6-9 May
   * [ID4Africa](https://id4africaevents.com/) (Cape Town, South Africa), 21-24 May
   * [Identiverse](https://identiverse.com/) (Las Vegas, US), 28-31 May
+  * [Heliview IAM](https://heliview.com/identity-access-management/) (Zeist, NL), 30 May
 
 # June 2024
   * [EIC](https://www.kuppingercole.com/events/eic2024) (Berlin), 4-7 June
