@@ -13,6 +13,7 @@
 # April 2024
   * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit/) (Washington, DC, US), 1-4 April 
   * [IAM Tech Day](https://iamtechday.org/) (Sao Paulo, BR), 10 April
+  * [OAuth Security Workshop](https://oauth.secworkshop.events/osw2024] (Rome, Italy), 10-12 April
   * [IIW XXXVIII](https://internetidentityworkshop.com/) Spring 2024 (Mountain View, US), 16-18 April
 
 # May 2024
