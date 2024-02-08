@@ -29,7 +29,7 @@
   * [Open Identity Summit](http://openidentity.eu/) (Porto, Portugal), 20-21 June
 
 # July 2024
-  * IETF 120 (Vancouver, BC), 20-26 July
+  * [IETF 120](https://www.ietf.org/how/meetings/120/) (Vancouver, BC), 20-26 July
 
 # August 2024
   * [Blackhat](https://www.blackhat.com/upcoming.html) (Las Vegas, Nevada, US), 3-8 August
@@ -37,7 +37,7 @@
 
 # September 2024
   * [Identity Week America](https://www.terrapinn.com/exhibition/identity-week-america/index.stm), 11-12 September
-  * TPAC 2024 (Anaheim, California, US), 23-27 September
+  * [TPAC 2024](https://www.w3.org/events/tpac/2024/) (Anaheim, California, US), 23-27 September
 
 # October 2024
   * [Authenticate](https://www.authenticatecon.com) (Carlsbad, California, US), 14-16 October
@@ -46,7 +46,7 @@
   * [IIW XXXVIX](https://internetidentityworkshop.com/) Fall 2024 (Mountain View, California, US), 29-31 October
 
 # November 2024
-  * IETF 121 (Dublin, IE), 2-8 November
+  * [IETF 121](https://www.ietf.org/how/meetings/121/) (Dublin, IE), 2-8 November
 
 # December 2024
   * Internet2 TechEx (Boston, Massachusets, US), 9-12 December
