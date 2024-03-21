@@ -8,13 +8,13 @@
 # March 2024
   * [Gartner Identity & Access Management Summit](https://www.gartner.com/en/conferences/emea/identity-access-management-uk/featured-topics/user-authentication) (London, UK), 4-5 March
   * [Internet2 Community Exchange](https://internet2.edu/2024-internet2-community-exchange/) (Chicago, US), 4-7 March
-  * [IETF 119](https://www.ietf.org/how/meetings/119/) (Brisbane, AU), 16-22 March
+  * [IETF 119](https://www.ietf.org/how/meetings/119/) (Brisbane, AU), 16-22 March {Standards Development}
 
 # April 2024
   * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit/) (Washington, DC, US), 1-4 April 
   * [IAM Tech Day](https://iamtechday.org/) (Sao Paulo, BR), 10 April
-  * [OAuth Security Workshop](https://oauth.secworkshop.events/osw2024) (Rome, IT), 10-12 April
-  * [IIW XXXVIII](https://internetidentityworkshop.com/) Spring 2024 (Mountain View, US), 16-18 April
+  * [OAuth Security Workshop](https://oauth.secworkshop.events/osw2024) (Rome, IT), 10-12 April {Standards Development}
+  * [IIW XXXVIII](https://internetidentityworkshop.com/) Spring 2024 (Mountain View, US), 16-18 April {Standards Development}
 
 # May 2024
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 6-9 May
@@ -30,7 +30,7 @@
   * [Open Identity Summit](http://openidentity.eu/) (Porto, Portugal), 20-21 June
 
 # July 2024
-  * [IETF 120](https://www.ietf.org/how/meetings/120/) (Vancouver, BC), 20-26 July
+  * [IETF 120](https://www.ietf.org/how/meetings/120/) (Vancouver, BC), 20-26 July {Standards Development}
 
 # August 2024
   * [Blackhat](https://www.blackhat.com/upcoming.html) (Las Vegas, Nevada, US), 3-8 August
@@ -38,16 +38,16 @@
 
 # September 2024
   * [Identity Week America](https://www.terrapinn.com/exhibition/identity-week-america/index.stm), 11-12 September
-  * [TPAC 2024](https://www.w3.org/events/tpac/2024/) (Anaheim, California, US), 23-27 September
+  * [TPAC 2024](https://www.w3.org/events/tpac/2024/) (Anaheim, California, US), 23-27 September {Standards Development}
 
 # October 2024
   * [Authenticate](https://www.authenticatecon.com) (Carlsbad, California, US), 14-16 October
   * [EDUCAUSE](https://www.educause.edu/) (San Antonio, Texas, US), 21-24 October
   * [Identity Week Asia](https://www.terrapinn.com/exhibition/identity-week-asia/index.stm) (Singapore), 22-23 October
-  * [IIW XXXVIX](https://internetidentityworkshop.com/) Fall 2024 (Mountain View, California, US), 29-31 October
+  * [IIW XXXVIX](https://internetidentityworkshop.com/) Fall 2024 (Mountain View, California, US), 29-31 October {Standards Development}
 
 # November 2024
-  * [IETF 121](https://www.ietf.org/how/meetings/121/) (Dublin, IE), 2-8 November
+  * [IETF 121](https://www.ietf.org/how/meetings/121/) (Dublin, IE), 2-8 November {Standards Development}
 
 # December 2024
   * Internet2 TechEx (Boston, Massachusets, US), 9-12 December
