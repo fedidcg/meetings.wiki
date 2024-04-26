@@ -9,7 +9,7 @@
   * [Gartner Identity & Access Management Summit](https://www.gartner.com/en/conferences/emea/identity-access-management-uk/agenda/topic) (London, UK), 24-25 March
 
 # April 2025
-  * [IIW XL](https://internetidentityworkshop.com/) Spring 2025 (Mountain View, US), 8-9 April {Standards Development}
+  * [IIW XL](https://internetidentityworkshop.com/) Spring 2025 (Mountain View, US), 8-10 April {Standards Development}
   * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit/) (Washington, DC, US), 21-24 April 
   * Internet2 Community Exchange (Anaheim, California, US), 28 April - 1 May
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 28 April - 1 May
