@@ -29,6 +29,7 @@
   * [Identity Week](https://www.terrapinn.com/exhibition/identity-week/index.stm) (Amsterdam), 11-12 June
   * [TNC24](https://tnc24.geant.org/) (Rennes, France), 11-14 June
   * [IDM Day](https://whitehallmedia.co.uk/idmjun2024/), (London, UK), 18 June
+  * [Digital Identity unConference Europe​](https://diceurope.org/), (Zurich) , 18-20 June
   * [Open Identity Summit](http://openidentity.eu/) (Porto, Portugal), 20-21 June
 
 # July 2024
@@ -41,6 +42,7 @@
 # September 2024
   * [Identity Week America](https://www.terrapinn.com/exhibition/identity-week-america/index.stm), 11-12 September
   * [TPAC 2024](https://www.w3.org/events/tpac/2024/) (Anaheim, California, US), 23-27 September {Standards Development}
+  * [Digital Identity unConference Africa​](https://www.didx.co.za/unconf-africa/) (Zurich), 23-27 September
 
 # October 2024
   * [Authenticate](https://www.authenticatecon.com) (Carlsbad, California, US), 14-16 October
