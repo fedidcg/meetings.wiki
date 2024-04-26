@@ -1,5 +1,5 @@
 # January 2025
-
+  * [APAC Digital Identity Unconference](https://www.apacdigitalid.org/en) (Bangkok), 22-24 January
 
 # February 2025
 
