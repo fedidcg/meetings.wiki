@@ -1,0 +1,39 @@
+# January 2025
+
+
+# February 2025
+
+
+# March 2025
+  * [IETF 122](https://www.ietf.org/meeting/122/) (Bangkok, TH), 15-21 March {Standards Development}
+  * [Gartner Identity & Access Management Summit](https://www.gartner.com/en/conferences/emea/identity-access-management-uk/agenda/topic) (London, UK), 24-25 March
+
+# April 2025
+  * [IIW XXXXL](https://internetidentityworkshop.com/) Spring 2025 (Mountain View, US), 8-9 April {Standards Development}
+  * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit/) (Washington, DC, US), 21-24 April 
+  * Internet2 Community Exchange (Anaheim, California, US), 28 April - 1 May
+  * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 28 April - 1 May
+
+# May 2025
+
+# June 2025
+
+
+# July 2025
+  * IETF 123 (Madrid, ES), 19-25 July {Standards Development}
+
+# August 2025
+
+
+# September 2025
+
+
+# October 2025
+
+
+# November 2025
+  * IETF 124 (TBD), 1-7 November {Standards Development}
+
+
+# December 2025
+  * Internet2 TechEx (Denver, Colorado, US), 8-12 December
