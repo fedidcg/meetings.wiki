@@ -18,6 +18,7 @@
 
 # May 2024
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 6-9 May
+  * [IDM Nordics](https://whitehallmedia.co.uk/idmnordicsmay2024/) (Stockholm, SE), 8 May
   * [ID4Africa](https://id4africaevents.com/) (Cape Town, South Africa), 21-24 May
   * [Identiverse](https://identiverse.com/) (Las Vegas, US), 28-31 May
   * [Heliview IAM](https://heliview.com/identity-access-management/) (Zeist, NL), 30 May
@@ -27,6 +28,7 @@
   * [EIC](https://www.kuppingercole.com/events/eic2024) (Berlin), 4-7 June
   * [Identity Week](https://www.terrapinn.com/exhibition/identity-week/index.stm) (Amsterdam), 11-12 June
   * [TNC24](https://tnc24.geant.org/) (Rennes, France), 11-14 June
+  * [IDM Day](https://whitehallmedia.co.uk/idmjun2024/), (London, UK), 18 June
   * [Open Identity Summit](http://openidentity.eu/) (Porto, Portugal), 20-21 June
 
 # July 2024
