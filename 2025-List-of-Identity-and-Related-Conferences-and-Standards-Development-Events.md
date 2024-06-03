@@ -17,7 +17,7 @@
 # May 2025
 
 # June 2025
-  * TNC25 (location TBD), 9-25 June
+  * TNC25 (location TBD), 9-15 June
 
 # July 2025
   * IETF 123 (Madrid, ES), 19-25 July {Standards Development}
