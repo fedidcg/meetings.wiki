@@ -15,6 +15,7 @@
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 28 April - 1 May
 
 # May 2025
+  * European Identity and Cloud Conference (EIC) (Berlin), 6-9 May
 
 # June 2025
   * TNC25 (location TBD), 9-15 June
