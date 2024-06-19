@@ -18,7 +18,7 @@
   * European Identity and Cloud Conference (EIC) (Berlin), 6-9 May
 
 # June 2025
-  * TNC25 (location TBD), 9-15 June
+  * [TNC25](https://tnc25.geant.org) (Brighton, UK), 9-15 June
 
 # July 2025
   * IETF 123 (Madrid, ES), 19-25 July {Standards Development}
