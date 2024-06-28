@@ -16,9 +16,10 @@
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 28 April - 1 May
 
 # May 2025
-  * European Identity and Cloud Conference (EIC) (Berlin), 6-9 May
+  * [European Identity and Cloud Conference](https://www.kuppingercole.com/events/eic2025) (EIC) (Berlin), 6-9 May
 
 # June 2025
+  * [Identiverse](https://identiverse.com) (Las Vegas, Nevada, US), 3-6 June
   * [TNC25](https://tnc25.geant.org) (Brighton, UK), 9-15 June
 
 # July 2025
