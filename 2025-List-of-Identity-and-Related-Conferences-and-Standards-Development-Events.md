@@ -35,7 +35,7 @@
 
 
 # November 2025
-  * IETF 124 (location TBD), 1-7 November {Standards Development}
+  * IETF 124 (Montreal, CA), 1-7 November {Standards Development}
 
 
 # December 2025
