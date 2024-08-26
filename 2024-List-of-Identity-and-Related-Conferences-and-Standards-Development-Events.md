@@ -58,5 +58,5 @@
   * [Identiverse Regional Events](https://events.identiverse.com/new-york) (New York, US) 19 November
 
 # December 2024
-  * Internet2 TechEx (Boston, Massachusets, US), 9-12 December
+  * [Internet2 TechEx](https://na.eventscloud.com/website/69276/) (Boston, Massachusets, US), 9-12 December
   * [Gartner IAM](https://www.gartner.com/en/conferences/na/identity-access-management-us/agenda), (Grapevine, Texas, US), 9-11 December
