@@ -46,6 +46,7 @@
   * [Digital Identity unConference Africa​](https://www.didx.co.za/unconf-africa/) (Zurich), 23-27 September
 
 # October 2024
+  * [Nordic APIs Platform Summit](https://nordicapis.com/events/platform-summit-2024/) (Stockholm, Sweden), 7-9 October
   * [Authenticate](https://www.authenticatecon.com) (Carlsbad, California, US), 14-16 October
   * [EDUCAUSE](https://www.educause.edu/) (San Antonio, Texas, US), 21-24 October
   * [Identity Week Asia](https://www.terrapinn.com/exhibition/identity-week-asia/index.stm) (Singapore), 22-23 October
@@ -53,6 +54,8 @@
 
 # November 2024
   * [IETF 121](https://www.ietf.org/how/meetings/121/) (Dublin, IE), 2-8 November {Standards Development}
+  * [Identiverse Regional Events](https://events.identiverse.com/chicago) (Chicago, US) 6 November
+  * [Identiverse Regional Events](https://events.identiverse.com/new-york) (New York, US) 19 November
 
 # December 2024
   * Internet2 TechEx (Boston, Massachusets, US), 9-12 December
