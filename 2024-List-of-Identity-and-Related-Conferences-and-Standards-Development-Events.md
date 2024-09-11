@@ -47,6 +47,7 @@
 
 # October 2024
   * [Nordic APIs Platform Summit](https://nordicapis.com/events/platform-summit-2024/) (Stockholm, Sweden), 7-9 October
+  * [EU Digital Identity Wallets Forum](https://www.globaltrustfoundation.org/walletsforum) (Berlin, Germany), 9 October
   * [Authenticate](https://www.authenticatecon.com) (Carlsbad, California, US), 14-16 October
   * [EDUCAUSE](https://www.educause.edu/) (San Antonio, Texas, US), 21-24 October
   * [Identity Week Asia](https://www.terrapinn.com/exhibition/identity-week-asia/index.stm) (Singapore), 22-23 October
