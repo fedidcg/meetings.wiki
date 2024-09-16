@@ -2,7 +2,7 @@
   * [APAC Digital Identity Unconference](https://www.apacdigitalid.org/en) (Bangkok), 22-24 January
 
 # February 2025
-
+  * [OAuth Security Workshop](https://oauth.secworkshop.events/osw2025) (Reykjavik), 26-28 February
 
 # March 2025
   * [IETF 122](https://www.ietf.org/meeting/122/) (Bangkok, TH), 15-21 March {Standards Development}
