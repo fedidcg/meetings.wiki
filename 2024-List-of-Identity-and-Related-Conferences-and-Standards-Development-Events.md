@@ -43,7 +43,7 @@
   * [Identity Week America](https://www.terrapinn.com/exhibition/identity-week-america/index.stm) (Washington, DC, US) 11-12 September
   * [BeyondCon](https://insights.beyondidentity.com/beyondcon-2024/about) (New York City, NY, US) 12 September
   * [TPAC 2024](https://www.w3.org/events/tpac/2024/) (Anaheim, California, US), 23-27 September {Standards Development}
-  * [Digital Identity unConference Africa​](https://www.didx.co.za/unconf-africa/) (Zurich), 23-27 September
+  * [Digital Identity unConference Africa​](https://didunconf.africa/) (Cape Town, SA), 23-27 September
 
 # October 2024
   * [Nordic APIs Platform Summit](https://nordicapis.com/events/platform-summit-2024/) (Stockholm, Sweden), 7-9 October
