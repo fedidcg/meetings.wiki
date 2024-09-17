@@ -26,7 +26,8 @@
   * IETF 123 (Madrid, ES), 19-25 July {Standards Development}
 
 # August 2025
-
+  * Blackhat USA (Las Vegas, Nevada, US), 2-7 August
+  * DEF CON 33 (Las Vegas, Nevada, US), 7-10 August
 
 # September 2025
 
