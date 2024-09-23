@@ -46,6 +46,7 @@
   * [Digital Identity unConference Africa​](https://didunconf.africa/) (Cape Town, SA), 23-27 September
 
 # October 2024
+  * [Machine Identity Security Conference](https://venafi.com/summit/) (Bostom, MA, US), 1-3 October
   * [Nordic APIs Platform Summit](https://nordicapis.com/events/platform-summit-2024/) (Stockholm, Sweden), 7-9 October
   * [EU Digital Identity Wallets Forum](https://www.globaltrustfoundation.org/walletsforum) (Berlin, Germany), 9 October
   * [Authenticate](https://www.authenticatecon.com) (Carlsbad, California, US), 14-16 October
