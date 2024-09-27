@@ -56,7 +56,8 @@
 
 # November 2024
   * [IETF 121](https://www.ietf.org/how/meetings/121/) (Dublin, IE), 2-8 November {Standards Development}
-  * [Identiverse Regional Events](https://events.identiverse.com/chicago) (Chicago, US) 6 November
+  * [Identiverse Regional Events](https://events.identiverse.com/chicago) (Chicago, US), 6 November
+  * [Future Identity Festival](https://thefutureidentity.com/events/europe/fid-festival/) (London, UK), 11-12 November
   * [Identiverse Regional Events](https://events.identiverse.com/new-york) (New York, US) 19 November
 
 # December 2024
