@@ -23,7 +23,7 @@
   * [TNC25](https://tnc25.geant.org) (Brighton, UK), 9-15 June
 
 # July 2025
-  * IETF 123 (Madrid, ES), 19-25 July {Standards Development}
+  * [IETF 123](https://www.ietf.org/meeting/123/) (Madrid, ES), 19-25 July {Standards Development}
 
 # August 2025
   * Blackhat USA (Las Vegas, Nevada, US), 2-7 August
@@ -37,7 +37,7 @@
 
 # November 2025
   * IETF 124 (Montreal, CA), 1-7 November {Standards Development}
-  * W3C TPAC (Kobe, JP), 10-14 November {Standards Development}
+  * [W3C TPAC](https://www.w3.org/events/tpac/2025/tpac-2025/) (Kobe, JP), 10-14 November {Standards Development}
 
 
 # December 2025
