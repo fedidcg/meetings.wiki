@@ -17,6 +17,7 @@
 
 # May 2025
   * [European Identity and Cloud Conference](https://www.kuppingercole.com/events/eic2025) (EIC) (Berlin), 6-9 May
+  * [ID4Africa](https://id4africaevents.com/) (Addis Ababa, Ethiopia), 20-23 May
 
 # June 2025
   * [Identiverse](https://identiverse.com) (Las Vegas, Nevada, US), 3-6 June
