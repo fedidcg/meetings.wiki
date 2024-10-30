@@ -1,3 +1,5 @@
+_Note: This list captures multi-day, general (i.e., non-vendor) events. For a list of one-day events easy to get to in Northern Europe, see https://github.com/martin-sandren-conf/iamconfs_
+
 # January 2025
   * [APAC Digital Identity Unconference](https://www.apacdigitalid.org/en) (Bangkok), 22-24 January
 
