@@ -36,7 +36,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 
 # October 2025
-
+* [Authenticate](https://authenticatecon.com/) (Carlsbad, California, US), 12-16 October
 
 # November 2025
   * IETF 124 (Montreal, CA), 1-7 November {Standards Development}
