@@ -19,6 +19,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 # May 2025
   * [European Identity and Cloud Conference](https://www.kuppingercole.com/events/eic2025) (EIC) (Berlin), 6-9 May
+  * [AuthCon](https://fusionauth.io/blog/authcon-press-release) (New York, NY, US), 14-15 May
   * [ID4Africa](https://id4africaevents.com/) (Addis Ababa, Ethiopia), 20-23 May
 
 # June 2025
@@ -36,12 +37,11 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 
 # October 2025
-* [Authenticate](https://authenticatecon.com/) (Carlsbad, California, US), 12-16 October
+  * [Authenticate](https://authenticatecon.com/) (Carlsbad, California, US), 12-16 October
 
 # November 2025
   * IETF 124 (Montreal, CA), 1-7 November {Standards Development}
   * [W3C TPAC](https://www.w3.org/events/tpac/2025/tpac-2025/) (Kobe, JP), 10-14 November {Standards Development}
-
 
 # December 2025
   * Internet2 TechEx (Denver, Colorado, US), 8-12 December
