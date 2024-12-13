@@ -12,7 +12,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 # April 2025
   * [TIIME Unconference](https://tiime-unconference.eu/) (Reading, UK), 1-3 April 
-  * [IIW XL](https://internetidentityworkshop.com/) Spring 2025 (Mountain View, US), 8-10 April {Standards Development}
+  * [IIW XL](https://internetidentityworkshop.com/) Spring 2025 (Mountain View, US), 8-10 April {Standards} Development}
   * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit/) (Washington, DC, US), 21-24 April 
   * Internet2 Community Exchange (Anaheim, California, US), 28 April - 1 May
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 28 April - 1 May
@@ -38,6 +38,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 # October 2025
   * [Authenticate](https://authenticatecon.com/) (Carlsbad, California, US), 12-16 October
+  * [IIW XL](https://internetidentityworkshop.com/) Fall 2025 (Mountain View, US), 21-23 October {Standards} Development}
 
 # November 2025
   * IETF 124 (Montreal, CA), 1-7 November {Standards Development}
