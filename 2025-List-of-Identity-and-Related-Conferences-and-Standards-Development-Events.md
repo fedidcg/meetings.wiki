@@ -4,6 +4,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [APAC Digital Identity Unconference](https://www.apacdigitalid.org/en) (Bangkok), 22-24 January
 
 # February 2025
+  * [International Workshop on Trends in Digital Identity](https://www.fbk.eu/it/event/30707/3rd-international-workshop-on-trends-in-digital-identity-tdi-2025/) (Bologna, Italy) 3 February
   * [OAuth Security Workshop](https://oauth.secworkshop.events/osw2025) (Reykjavik), 26-28 February
 
 # March 2025
