@@ -9,6 +9,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [OAuth Security Workshop](https://oauth.secworkshop.events/osw2025) (Reykjavik), 26-28 February
 
 # March 2025
+  * [Digital Identity unConference Europe (DICE) Ecosystems](https://diceurope.org/) (Zurich, CH), 4-5 March
   * [IETF 122](https://www.ietf.org/meeting/122/) (Bangkok, TH), 15-21 March {Standards Development}
   * [Gartner Identity & Access Management Summit](https://www.gartner.com/en/conferences/emea/identity-access-management-uk/agenda/topic) (London, UK), 24-25 March
 
@@ -36,7 +37,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * DEF CON 33 (Las Vegas, Nevada, US), 7-10 August
 
 # September 2025
-
+  * [Digital Identity unConference Europe (DICE)](https://diceurope.org/) (Zurich, CH), 2-4 September
 
 # October 2025
   * [Authenticate](https://authenticatecon.com/) (Carlsbad, California, US), 12-16 October
