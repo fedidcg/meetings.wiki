@@ -17,7 +17,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [TIIME Unconference](https://tiime-unconference.eu/) (Reading, UK), 1-3 April 
   * [IIW XL](https://internetidentityworkshop.com/) Spring 2025 (Mountain View, US), 8-10 April {Standards} Development}
   * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit/) (Washington, DC, US), 21-24 April 
-  * Internet2 Community Exchange (Anaheim, California, US), 28 April - 1 May
+  * [Internet2 Community Exchange](https://na.eventscloud.com/website/76216/) (Anaheim, California, US), 28 April - 1 May
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 28 April - 1 May
 
 # May 2025
@@ -33,8 +33,8 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [IETF 123](https://www.ietf.org/meeting/123/) (Madrid, ES), 19-25 July {Standards Development}
 
 # August 2025
-  * Blackhat USA (Las Vegas, Nevada, US), 2-7 August
-  * DEF CON 33 (Las Vegas, Nevada, US), 7-10 August
+  * [Blackhat USA](https://www.blackhat.com/us-25/) (Las Vegas, Nevada, US), 2-7 August
+  * [DEF CON 33](https://defcon.org/) (Las Vegas, Nevada, US), 7-10 August
 
 # September 2025
   * [Digital Identity unConference Europe (DICE)](https://diceurope.org/) (Zurich, CH), 2-4 September
@@ -44,7 +44,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [IIW XL](https://internetidentityworkshop.com/) Fall 2025 (Mountain View, US), 21-23 October {Standards} Development}
 
 # November 2025
-  * IETF 124 (Montreal, CA), 1-7 November {Standards Development}
+  * [IETF 124](https://www.ietf.org/meeting/124/) (Montreal, CA), 1-7 November {Standards Development}
   * [W3C TPAC](https://www.w3.org/events/tpac/2025/tpac-2025/) (Kobe, JP), 10-14 November {Standards Development}
 
 # December 2025
