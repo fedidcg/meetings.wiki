@@ -35,6 +35,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 # August 2025
   * [Blackhat USA](https://www.blackhat.com/us-25/) (Las Vegas, Nevada, US), 2-7 August
   * [DEF CON 33](https://defcon.org/) (Las Vegas, Nevada, US), 7-10 August
+  * [EDId: 2nd International Workshop on Emerging Digital Identities](https://2025.ares-conference.eu/program/edid/) (Ghent, Belgium), 11-14 August
 
 # September 2025
   * [Digital Identity unConference Europe (DICE)](https://diceurope.org/) (Zurich, CH), 2-4 September
