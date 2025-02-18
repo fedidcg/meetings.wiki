@@ -24,6 +24,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [European Identity and Cloud Conference](https://www.kuppingercole.com/events/eic2025) (EIC) (Berlin), 6-9 May
   * [AuthCon](https://fusionauth.io/blog/authcon-press-release) (New York, NY, US), 14-15 May
   * [ID4Africa](https://id4africaevents.com/) (Addis Ababa, Ethiopia), 20-23 May
+  * [Biometrics Institute Asia-Pacific Conference 2025](https://www.biometricsinstitute.org/event/asia-pacific-conference-2025/) (Sydney, Australia), 21-22 May
 
 # June 2025
   * [Identiverse](https://identiverse.com) (Las Vegas, Nevada, US), 3-6 June
@@ -42,6 +43,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 # October 2025
   * [Authenticate](https://authenticatecon.com/) (Carlsbad, California, US), 12-16 October
+  * [Biometrics Institute Congress](https://www.biometricsinstitute.org/event/biometrics-institute-congress-and-side-events-2025/) (London, UK), 15-16 October
   * [IIW XL](https://internetidentityworkshop.com/) Fall 2025 (Mountain View, US), 21-23 October {Standards} Development}
 
 # November 2025
