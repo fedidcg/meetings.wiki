@@ -15,6 +15,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 # April 2025
   * [TIIME Unconference](https://tiime-unconference.eu/) (Reading, UK), 1-3 April 
+  * [Global AI Summit on Africa](https://c4ir.rw/global-ai-summit-on-africa) (Kigali, Rwanda), 3-4 April
   * [IIW XL](https://internetidentityworkshop.com/) Spring 2025 (Mountain View, US), 8-10 April {Standards} Development}
   * [IAPP Global Privacy Summit](https://iapp.org/conference/global-privacy-summit/) (Washington, DC, US), 21-24 April 
   * [Internet2 Community Exchange](https://na.eventscloud.com/website/76216/) (Anaheim, California, US), 28 April - 1 May
