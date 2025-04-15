@@ -53,4 +53,4 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [W3C TPAC](https://www.w3.org/events/tpac/2025/tpac-2025/) (Kobe, JP), 10-14 November {Standards Development}
 
 # December 2025
-  * Internet2 TechEx (Denver, Colorado, US), 8-12 December
+  * [Internet2 TechEx](https://events.internet2.edu/website/84273/?_gl=1*qo3dps*_ga*MTMwOTc3MTQ0MC4xNzQ0Njc1OTI3*_ga_GY7HRD6PTP*MTc0NDY3NTkyNy4xLjAuMTc0NDY3NTkyNy42MC4wLjA.) (Denver, Colorado, US), 8-12 December
