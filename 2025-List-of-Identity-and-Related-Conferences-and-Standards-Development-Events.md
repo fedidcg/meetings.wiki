@@ -32,6 +32,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [TNC25](https://tnc25.geant.org) (Brighton, UK), 9-15 June
 
 # July 2025
+  * [Global Digital Collaboration](https://openwallet.foundation/2025/03/24/save-the-date-global-digital-collaboration-july-1-2-2025-in-geneva-switzerland/) (Geneva, CH), 1-2 July
   * [IETF 123](https://www.ietf.org/meeting/123/) (Madrid, ES), 19-25 July {Standards Development}
 
 # August 2025
