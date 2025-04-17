@@ -25,6 +25,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [European Identity and Cloud Conference](https://www.kuppingercole.com/events/eic2025) (EIC) (Berlin), 6-9 May
   * [AuthCon](https://fusionauth.io/blog/authcon-press-release) (New York, NY, US), 14-15 May
   * [ID4Africa](https://id4africaevents.com/) (Addis Ababa, Ethiopia), 20-23 May
+  * [Open Identity Summit](https://unibw.de/oid) (Neubiberg, Germany), 22-23 May
   * [Biometrics Institute Asia-Pacific Conference 2025](https://www.biometricsinstitute.org/event/asia-pacific-conference-2025/) (Sydney, Australia), 21-22 May
 
 # June 2025
