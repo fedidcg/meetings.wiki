@@ -1,0 +1,36 @@
+_Note: This list captures multi-day, general (i.e., non-vendor) events. For a list of one-day events easy to get to in Northern Europe, see https://github.com/martin-sandren-conf/iamconfs_
+
+# January 2026
+
+
+# February 2026
+  * [TIIME Unconference](https://tiime-unconference.eu/) (Amsterdam), 9-12 February
+
+# March 2026
+  * [IETF 125](https://www.ietf.org/meeting/125/) (Shenzen, CN), 14-20 March
+
+# April 2026
+
+
+# May 2026
+
+
+# June 2026
+
+
+# July 2026
+  * IETF 126 (Viena, AT), 18-24 July
+
+# August 2026
+
+
+# September 2026
+
+
+# October 2026
+
+
+# November 2026
+  * IETF 127 (San Francisco, US), 14-20 November
+
+# December 2026
