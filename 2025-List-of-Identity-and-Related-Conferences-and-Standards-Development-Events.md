@@ -44,6 +44,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 # September 2025
   * [Digital Identity unConference Europe (DICE)](https://diceurope.org/) (Zurich, CH), 2-4 September
   * [Identity Week - US](https://www.terrapinn.com/exhibition/identity-week-america/?trc=blog) (Washington, DC), 10-11 September
+  * [IAM Tech Day](https://iamtechday.org/eventos/iam-tech-day-europa-2025/) (Porto, PT), 23 September
 
 # October 2025
   * [Authenticate](https://authenticatecon.com/) (Carlsbad, California, US), 12-16 October
