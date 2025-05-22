@@ -15,7 +15,8 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 
 # May 2026
-  * EIC (Berlin), 19-22 May
+  * [ID4Africa](https://id4africa.com/annual-general-meetings/) (Abidjan, CI), 12-15 May
+  * EIC (Berlin, DE), 19-22 May
 
 # June 2026
 
