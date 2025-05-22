@@ -14,13 +14,13 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 
 # May 2026
-
+  * EIC (Berlin), 19-22 May
 
 # June 2026
 
 
 # July 2026
-  * IETF 126 (Viena, AT), 18-24 July
+  * IETF 126 (Vienna, AT), 18-24 July
 
 # August 2026
 
