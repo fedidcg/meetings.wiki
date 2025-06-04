@@ -19,7 +19,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * EIC (Berlin, DE), 19-22 May
 
 # June 2026
-
+  * [Identiverse](https://identiverse.com) (Las Vegas, US), 15-18 June
 
 # July 2026
   * IETF 126 (Vienna, AT), 18-24 July
