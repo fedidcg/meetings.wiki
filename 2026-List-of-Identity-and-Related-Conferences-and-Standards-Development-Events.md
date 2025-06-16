@@ -32,7 +32,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 
 # October 2026
-
+  * W3C TPAC (Dublin, IE), 26-30 October
 
 # November 2026
   * IETF 127 (San Francisco, US), 14-20 November
