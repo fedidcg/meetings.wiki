@@ -12,7 +12,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 23-26 March
 
 # April 2026
-
+  * Internet Identity Workshop (Mountain View, US), Dates TBD
 
 # May 2026
   * [ID4Africa](https://id4africa.com/annual-general-meetings/) (Abidjan, CI), 12-15 May
@@ -32,6 +32,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 
 # October 2026
+  * Internet Identity Workshop (Mountain View, US), Dates TBD
   * W3C TPAC (Dublin, IE), 26-30 October
 
 # November 2026
