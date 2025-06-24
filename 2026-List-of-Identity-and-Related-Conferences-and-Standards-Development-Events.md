@@ -16,10 +16,10 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 # May 2026
   * [ID4Africa](https://id4africa.com/annual-general-meetings/) (Abidjan, CI), 12-15 May
-  * EIC (Berlin, DE), 19-22 May
+  * [EIC](https://www.kuppingercole.com/events/eic2026) (Berlin, DE), 19-22 May
 
 # June 2026
-  * TNC26 (Helsinki, FI), 8-12 June
+  * [TNC26](https://tnc26.geant.org/) (Helsinki, FI), 8-12 June
   * [Identiverse](https://identiverse.com) (Las Vegas, US), 15-18 June
 
 # July 2026
