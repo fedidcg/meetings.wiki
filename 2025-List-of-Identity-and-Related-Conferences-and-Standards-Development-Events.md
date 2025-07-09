@@ -42,7 +42,6 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [EDId: 2nd International Workshop on Emerging Digital Identities](https://2025.ares-conference.eu/program/edid/) (Ghent, Belgium), 11-14 August
 
 # September 2025
-  * [Digital Identity unConference Europe (DICE)](https://diceurope.org/) (Zurich, CH), 2-4 September
   * [Identity Week - US](https://www.terrapinn.com/exhibition/identity-week-america/?trc=blog) (Washington, DC), 10-11 September
   * [IAM Tech Day](https://iamtechday.org/eventos/iam-tech-day-europa-2025/) (Porto, PT), 23 September
 
@@ -52,6 +51,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [IIW XL](https://internetidentityworkshop.com/) Fall 2025 (Mountain View, US), 21-23 October {Standards Development}
 
 # November 2025
+  * [Digital Identity unConference Europe (DICE)](https://diceurope.org/) (Zurich, CH), TBD November
   * [IETF 124](https://www.ietf.org/meeting/124/) (Montreal, CA), 1-7 November {Standards Development}
   * [W3C TPAC](https://www.w3.org/events/tpac/2025/tpac-2025/) (Kobe, JP), 10-14 November {Standards Development}
 
