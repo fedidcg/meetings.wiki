@@ -48,7 +48,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 # October 2025
   * [Authenticate](https://authenticatecon.com/) (Carlsbad, California, US), 12-16 October
   * [Biometrics Institute Congress](https://www.biometricsinstitute.org/event/biometrics-institute-congress-and-side-events-2025/) (London, UK), 15-16 October
-  * [IIW XL](https://internetidentityworkshop.com/) Fall 2025 (Mountain View, US), 21-23 October {Standards Development}
+  * [IIW XL](https://internetidentityworkshop.com/) Fall 2025 (Mountain View, US), 28-30 October {Standards Development}
 
 # November 2025
   * [Digital Identity unConference Europe (DICE)](https://diceurope.org/) (Zurich, CH), TBD November
