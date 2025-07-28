@@ -21,7 +21,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 # June 2026
   * [TNC26](https://tnc26.geant.org/) (Helsinki, FI), 8-12 June
   * [Identiverse](https://identiverse.com) (Las Vegas, US), 15-18 June
-  * Global Digital Collaboration Conference (Switzerland, CH), 24-26 June
+  * Global Digital Collaboration Conference (Laussane, CH), 24-26 June
 
 # July 2026
   * IETF 126 (Vienna, AT), 18-24 July
