@@ -29,7 +29,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * IETF 126 (Vienna, AT), 18-24 July
 
 # August 2026
-
+   * Black Hat USA (Las Vegas, US), 1-6 August
 
 # September 2026
 
