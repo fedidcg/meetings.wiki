@@ -9,7 +9,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 # March 2026
   * [Identity & Payments Summit](https://www.stasummit.com/) (Houston, US), 2-4 March
   * [IETF 125](https://www.ietf.org/meeting/125/) (Shenzen, CN), 14-20 March
-  * [Gartner IAM](https://www.gartner.com/en/conferences/emea/identity-access-management-uk) (London, UK), 23-24 March
+  * [Gartner IAM](https://www.gartner.com/en/conferences/emea/identity-access-management-uk) (London, UK), 9-10 March
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 23-26 March
 
 # April 2026
