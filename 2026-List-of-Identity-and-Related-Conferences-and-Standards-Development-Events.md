@@ -23,7 +23,6 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [TNC26](https://tnc26.geant.org/) (Helsinki, FI), 8-12 June
   * [Identity Week Europe](https://www.terrapinn.com/exhibition/identity-week?trc=blog) (Amsterdam, NL), 9-10 June
   * [Identiverse](https://identiverse.com) (Las Vegas, US), 15-18 June
-  * Global Digital Collaboration Conference (Laussane, CH), 24-26 June
 
 # July 2026
   * IETF 126 (Vienna, AT), 18-24 July
@@ -32,7 +31,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
    * Black Hat USA (Las Vegas, US), 1-6 August
 
 # September 2026
-
+  * [Global Digital Collaboration Conference](https://globaldigitalcollaboration.org/) (Geneva, CH), 1-3 September
 
 # October 2026
   * Internet Identity Workshop (Mountain View, US), Dates TBD
