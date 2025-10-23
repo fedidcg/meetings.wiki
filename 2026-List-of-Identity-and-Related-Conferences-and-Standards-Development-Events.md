@@ -5,6 +5,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 # February 2026
   * [TIIME Unconference](https://tiime-unconference.eu/) (Amsterdam), 9-12 February
+  * [DID:UNCONF Africa](https://didunconf.africa/) (South Africa) 24-26 February
 
 # March 2026
   * [Identity & Payments Summit](https://www.stasummit.com/) (Houston, US), 2-4 March
