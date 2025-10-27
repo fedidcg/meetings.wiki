@@ -33,6 +33,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 # September 2026
   * [Global Digital Collaboration Conference](https://globaldigitalcollaboration.org/) (Geneva, CH), 1-3 September
+  * [Hybrid Identity Conference](https://www.hipconf.com/) (Nashville, TN, US), 8-10 September
 
 # October 2026
   * Internet Identity Workshop (Mountain View, US), Dates TBD
