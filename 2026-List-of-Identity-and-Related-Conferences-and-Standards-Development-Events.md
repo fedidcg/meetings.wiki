@@ -37,7 +37,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [Hybrid Identity Conference](https://www.hipconf.com/) (Nashville, TN, US), 8-10 September
 
 # October 2026
-  * Internet Identity Workshop (Mountain View, US), Dates TBD
+  * Internet Identity Workshop (Mountain View, US), 20-22 October
   * [Authenticate](https://authenticatecon.com) (Carlsbad, CA, US), 19-21 October
   * W3C TPAC (Dublin, IE), 26-30 October
 
