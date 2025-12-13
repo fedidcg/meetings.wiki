@@ -39,6 +39,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 # October 2026
   * Internet Identity Workshop (Mountain View, US), 20-22 October
   * [Authenticate](https://authenticatecon.com) (Carlsbad, CA, US), 19-21 October
+  * [Internet2 TechEx](https://events.internet2.edu/website/88260/) (Minneapolis, WI, US), 26-30 October
   * W3C TPAC (Dublin, IE), 26-30 October
 
 # November 2026
