@@ -19,6 +19,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 # May 2026
   * [ID4Africa](https://id4africa.com/annual-general-meetings/) (Abidjan, CI), 12-15 May
   * [EIC](https://www.kuppingercole.com/events/eic2026) (Berlin, DE), 19-22 May
+  * [OAuth Security Workshop](https://oauth.secworkshop.events/startseite) (Leipzig, DE), 27-29 May
 
 # June 2026
   * [Authenticate APAC 2026](https://authenticatecon.com/event/authenticate-apac-2026) (Singapore), 2-3 June
