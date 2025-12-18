@@ -14,7 +14,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 23-26 March
 
 # April 2026
-  * Internet Identity Workshop (Mountain View, US), 28-30 April
+  * [Internet Identity Workshop](https://internetidentityworkshop.com/) (Mountain View, US), 28-30 April
 
 # May 2026
   * [ID4Africa](https://id4africa.com/annual-general-meetings/) (Abidjan, CI), 12-15 May
@@ -28,10 +28,10 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [Identiverse](https://identiverse.com) (Las Vegas, US), 15-18 June
 
 # July 2026
-  * IETF 126 (Vienna, AT), 18-24 July
+  * [IETF 126](https://www.ietf.org/meeting/126/) (Vienna, AT), 18-24 July
 
 # August 2026
-   * Black Hat USA (Las Vegas, US), 1-6 August
+   * [Black Hat USA](https://blackhat.com/upcoming.html#usa) (Las Vegas, US), 1-6 August
 
 # September 2026
   * [Global Digital Collaboration Conference](https://globaldigitalcollaboration.org/) (Geneva, CH), 1-3 September
@@ -40,11 +40,11 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 # October 2026
   * [Authenticate](https://authenticatecon.com) (Carlsbad, CA, US), 19-21 October
   * [Internet2 TechEx](https://events.internet2.edu/website/88260/) (Minneapolis, WI, US), 26-30 October
-  * W3C TPAC (Dublin, IE), 26-30 October
+  * [W3C TPAC](https://www.w3.org/events/tpac/2026/tpac-2026/) (Dublin, IE), 26-30 October
 
 # November 2026
-  * Internet Identity Workshop (Mountain View, US), 3-5 November
-  * IETF 127 (San Francisco, US), 14-20 November
+  * [Internet Identity Workshop](https://internetidentityworkshop.com/) (Mountain View, US), 3-5 November
+  * [IETF 127](https://www.ietf.org/meeting/127/) (San Francisco, US), 14-20 November
 
 # December 2026
   * [Gartner IAM US](https://www.gartner.com/en/conferences/na/identity-access-management-us) (Las Vegas, NV, US), 7-9 December
