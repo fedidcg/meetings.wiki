@@ -26,6 +26,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [TNC26](https://tnc26.geant.org/) (Helsinki, FI), 8-12 June
   * [Identity Week Europe](https://www.terrapinn.com/exhibition/identity-week?trc=blog) (Amsterdam, NL), 9-10 June
   * [Identiverse](https://identiverse.com) (Las Vegas, US), 15-18 June
+  * [Digital Identity unConference Europe (DICE)](https://joinfuse.us10.list-manage.com/track/click?u=0e83dbe2b7d7819366df7a6f1&id=4a9e57ad70&e=2eaba84601) (Copenhagen, DK), 22-24 June
 
 # July 2026
   * [IETF 126](https://www.ietf.org/meeting/126/) (Vienna, AT), 18-24 July
