@@ -1,15 +1,18 @@
 _Note: This list captures multi-day, general (i.e., non-vendor) events. For a list of one-day events easy to get to in Northern Europe, see https://github.com/martin-sandren-conf/iamconfs_
 
 # January 2026
-
+  * [OmniSecure](https://omnisecure.berlin/) (Berlin, DE), 19-21 January
+  * [UNCITRAL Colloquium on Digital Payments and Paperless Trade](https://uncitral.un.org/en/paymentspaperlesstrade) (Vienna, AT), 19-22 January
 
 # February 2026
-  * [TIIME Unconference](https://tiime-unconference.eu/) (Amsterdam), 9-12 February
-  * [DID:UNCONF Africa](https://didunconf.africa/) (South Africa) 24-26 February
+  * [TIIME Unconference](https://tiime-unconference.eu/) (Amsterdam, NL), 9-12 February
+  * [ID:Smart 2026 Workshop](https://cast-forum.de/workshops/infos.html), (Darmstadt, DE), 18-19 February
+  * [DID:UNCONF Africa](https://didunconf.africa/) (Stellenbosch, ZA) 24-26 February
 
 # March 2026
   * [Identity & Payments Summit](https://www.stasummit.com/) (Houston, US), 2-4 March
   * [Gartner IAM](https://www.gartner.com/en/conferences/emea/identity-access-management-uk) (London, UK), 9-10 March
+  * [Authenticon](https://authenticon.io/) (Dresden, DE), 11-12 March
   * [IETF 125](https://www.ietf.org/meeting/125/) (Shenzen, CN), 14-20 March
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 23-26 March
 
@@ -37,6 +40,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
 
 # September 2026
   * [Global Digital Collaboration Conference](https://globaldigitalcollaboration.org/) (Geneva, CH), 1-3 September
+  * [Identity Week - US](https://www.terrapinn.com/exhibition/identity-week-america/index.stm) (Washington, DC, US), 2-3 September
   * [Hybrid Identity Conference](https://www.hipconf.com/) (Nashville, TN, US), 8-10 September
 
 # October 2026
