@@ -1,4 +1,4 @@
-_Note: This list captures multi-day, general (i.e., non-vendor) events. For a list of one-day events easy to get to in Northern Europe, see https://github.com/martin-sandren-conf/iamconfs_
+_Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events. For a list of one-day events easy to get to in Northern Europe, see https://github.com/martin-sandren-conf/iamconfs_
 
 # January 2026
   * [OmniSecure](https://omnisecure.berlin/) (Berlin, DE), 19-21 January
@@ -17,6 +17,7 @@ _Note: This list captures multi-day, general (i.e., non-vendor) events. For a li
   * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 23-26 March
 
 # April 2026
+  * [Identity Management Day](https://www.idsalliance.org/event/identity-management-day-2026/) (multiple locations), 14 April
   * [International Workshop on Trends in Digital Identity (TDI)](https://st.fbk.eu/events/TDI2026/) (Verona, IT), 20-21 April
   * [Internet Identity Workshop](https://internetidentityworkshop.com/) (Mountain View, US), 28-30 April
 
