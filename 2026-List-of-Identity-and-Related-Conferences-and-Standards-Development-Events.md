@@ -24,6 +24,7 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 # May 2026
   * [ID4Africa](https://id4africa.com/annual-general-meetings/) (Abidjan, CI), 12-15 May
   * [EIC](https://www.kuppingercole.com/events/eic2026) (Berlin, DE), 19-22 May
+  * [LisbonID Conference](https://lid-event.com/) (Lisbon, PT), 27-28 May
   * [OAuth Security Workshop](https://oauth.secworkshop.events/startseite) (Leipzig, DE), 27-29 May
 
 # June 2026
