@@ -26,3 +26,4 @@
 * [IETF 130](https://www.ietf.org/meeting/upcoming/) (Vancouver, CA), 6-12 November
 
 # December
+* W3C TPAC 2027 (Panamá, PA), 6-10 December
