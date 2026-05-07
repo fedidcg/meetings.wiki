@@ -6,7 +6,7 @@
 # March
 * [TIIME Unconference](https://tiime-unconference.eu/) (Karlsruhe, DE), 1-5 March
 * [IETF 128](https://www.ietf.org/meeting/upcoming/) (Asia), 6-12 March
-* [DID:UNCONF Africa](https://didunconf.africa/) (TBD), 16-18 March
+* [DID:UNCONF Africa](https://didunconf.africa/) (Stellenbosch, ZA), 16-18 March
 
 # April
 * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 5-8 April
