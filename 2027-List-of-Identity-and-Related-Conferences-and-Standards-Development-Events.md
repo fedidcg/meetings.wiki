@@ -13,6 +13,7 @@
 * [IIW](https://internetidentityworkshop.com/) (Mountain View, US), 27-29 April
 
 # May
+* EIC (Berlin, DE), 11-14 May
 
 # June
 
