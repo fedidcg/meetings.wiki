@@ -17,6 +17,7 @@
 * EIC (Berlin, DE), 11-14 May
 
 # June
+* Identiverse (Las Vegas, US), 28 June-1 July
 
 # July
 * [IETF 129](https://www.ietf.org/meeting/upcoming/) (Europe), 17-23 July
