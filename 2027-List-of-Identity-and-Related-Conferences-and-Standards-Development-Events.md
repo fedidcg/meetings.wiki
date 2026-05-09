@@ -28,6 +28,7 @@
 
 # October
 * Authenticate (TBD, US), 18-21 October
+* [IIW](https://internetidentityworkshop.com/) (Mountain View, US), 19-21 October
 
 # November
 * [IETF 130](https://www.ietf.org/meeting/upcoming/) (Vancouver, CA), 6-12 November
