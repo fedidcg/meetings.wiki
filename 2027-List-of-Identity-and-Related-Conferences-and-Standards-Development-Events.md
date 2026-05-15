@@ -20,7 +20,7 @@
 * Identiverse (Las Vegas, US), 28 June-1 July
 
 # July
-* [IETF 129](https://www.ietf.org/meeting/upcoming/) (Europe), 17-23 July
+* [IETF 129](https://www.ietf.org/meeting/upcoming/) (Berlin, DE), 17-23 July
 
 # August
 
