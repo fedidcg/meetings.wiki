@@ -14,7 +14,7 @@
 * [IIW](https://internetidentityworkshop.com/) (Mountain View, US), 27-29 April
 
 # May
-* EIC (Berlin, DE), 11-14 May
+* [EIC](https://www.kuppingercole.com/events/eic2027) (Berlin, DE), 11-14 May
 
 # June
 * [TNC27](https://tnc27.geant.org/) (Liège, BE) 7-11 June
