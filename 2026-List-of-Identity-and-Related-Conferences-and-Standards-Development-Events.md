@@ -39,6 +39,7 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 
 # August 2026
    * [Black Hat USA](https://blackhat.com/upcoming.html#usa) (Las Vegas, US), 1-6 August
+   * [DEF CON](https://defcon.org/) (Las Vegas, US), 6-9 August
 
 # September 2026
   * [Global Digital Collaboration Conference](https://globaldigitalcollaboration.org/) (Geneva, CH), 1-3 September
