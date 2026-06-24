@@ -17,12 +17,15 @@
 * EIC (Berlin, DE), 11-14 May
 
 # June
-* Identiverse (Las Vegas, US), 28 June-1 July
+* [TNC27](https://tnc27.geant.org/) (Liège, BE) 7-11 June
+* [Identiverse](https://identiverse.com) (Las Vegas, US), 28 June-1 July
 
 # July
 * [IETF 129](https://www.ietf.org/meeting/upcoming/) (Berlin, DE), 17-23 July
 
 # August
+* BlackHat (Las Vegas, US), [exact dates TBD]
+* DEF CON (Las Vegas, US), 5-8 August
 
 # September
 
