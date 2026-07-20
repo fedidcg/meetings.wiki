@@ -47,6 +47,7 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
   * [Hybrid Identity Conference](https://www.hipconf.com/) (Nashville, TN, US), 8-10 September
 
 # October 2026
+  * [LDAPCon](https://ldapcon.org/2026/) (Tübingen, DE), 6-8 October
   * [Authenticate](https://authenticatecon.com) (Carlsbad, CA, US), 19-21 October
   * [Internet2 TechEx](https://events.internet2.edu/website/88260/) (Minneapolis, WI, US), 26-30 October
   * [W3C TPAC](https://www.w3.org/events/tpac/2026/tpac-2026/) (Dublin, IE), 26-30 October
