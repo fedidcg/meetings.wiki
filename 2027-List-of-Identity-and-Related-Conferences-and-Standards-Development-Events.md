@@ -5,7 +5,7 @@
 
 # March
 * [TIIME Unconference](https://tiime-unconference.eu/) (Karlsruhe, DE), 1-5 March
-* [IETF 128](https://www.ietf.org/meeting/upcoming/) (Asia), 6-12 March
+* [IETF 128](https://www.ietf.org/meeting/upcoming/) (Kuala Lampur, MY), 6-12 March
 * [Gartner IAM Summit](https://www.gartner.com/en/conferences/emea/identity-access-management-uk) (London, UK), 8-9 March
 * [DID:UNCONF Africa](https://didunconf.africa/) (Stellenbosch, ZA), 16-18 March
 
