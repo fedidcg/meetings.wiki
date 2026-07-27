@@ -1,7 +1,7 @@
 # January
 
 # February
-* OpenID Global Conference (London, UK), 2-4 February
+* [OpenID Global Conference](https://openid.net/conference/) (London, UK), 2-4 February
 
 # March
 * [TIIME Unconference](https://tiime-unconference.eu/) (Karlsruhe, DE), 1-5 March
