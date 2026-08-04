@@ -14,6 +14,7 @@
 * [IIW](https://internetidentityworkshop.com/) (Mountain View, US), 27-29 April
 
 # May
+* [Safeguard](https://www.safeguardevent.com/) (Colorado Springs, US), 10-13 May
 * [EIC](https://www.kuppingercole.com/events/eic2027) (Berlin, DE), 11-14 May
 
 # June
