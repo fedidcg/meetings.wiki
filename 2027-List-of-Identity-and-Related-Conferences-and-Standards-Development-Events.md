@@ -1,6 +1,7 @@
 _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events. For a list of one-day events easy to get to in Northern Europe, see https://github.com/martin-sandren-conf/iamconfs_
 
 # January
+* [OmniSecure](https://omnisecure.berlin/) (Berlin, DE), 18-21 January
 
 # February
 * [OpenID Global Conference](https://openid.net/conference/) (London, UK), 2-4 February
