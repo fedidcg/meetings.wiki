@@ -12,13 +12,15 @@
 # April
 * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 5-8 April
 * [IIW](https://internetidentityworkshop.com/) (Mountain View, US), 27-29 April
+* [Asia Money 20/20](https://asia.money2020.com/) (Bangkok, TH) 27–29 April
 
 # May
 * [Safeguard](https://www.safeguardevent.com/) (Colorado Springs, US), 10-13 May
 * [EIC](https://www.kuppingercole.com/events/eic2027) (Berlin, DE), 11-14 May
 
 # June
-* [TNC27](https://tnc27.geant.org/) (Liège, BE) 7-11 June
+* [TNC27](https://tnc27.geant.org/) (Liège, BE), 7-11 June
+* [Europe Money 20/20](https://europe.money2020.com/) (Amsterdam, NL), 8–10 June
 * [Identiverse](https://identiverse.com) (Las Vegas, US), 28 June-1 July
 
 # July
