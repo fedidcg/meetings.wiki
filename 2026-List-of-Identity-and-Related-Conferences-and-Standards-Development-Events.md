@@ -56,7 +56,9 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 # November 2026
   * [Internet Identity Workshop](https://internetidentityworkshop.com/) (Mountain View, US), 3-5 November
   * [Identiverse DC](https://events.identiverse.com/washington-dc) (Washington, DC, US), 9-10 November
+  * [Future Identity Festival - Europe](https://thefutureidentity.com/events/europe/fid-festival/) (London, UK), 9–10 November
   * [IETF 127](https://www.ietf.org/meeting/127/) (San Francisco, US), 14-20 November
 
 # December 2026
   * [Gartner IAM US](https://www.gartner.com/en/conferences/na/identity-access-management-us) (Las Vegas, NV, US), 7-9 December
+  * [Future Identity Festival - US](https://thefutureidentity.com/events/north-america/fid-festival/) (Austin, TX, US), 8–9 December
