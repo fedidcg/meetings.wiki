@@ -32,8 +32,8 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 * [IETF 129](https://www.ietf.org/meeting/upcoming/) (Berlin, DE), 17-23 July
 
 # August
-* BlackHat (Las Vegas, US), [exact dates TBD]
-* DEF CON (Las Vegas, US), 5-8 August
+* [BlackHat](https://blackhat.com/upcoming.html#usa) (Las Vegas, US), 31 July–5 August
+* [DEF CON](https://defcon.org/) (Las Vegas, US), 5-8 August
 
 # September
 * Global Digital Collaboration (Geneva, CH), 7–9 September
