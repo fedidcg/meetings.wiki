@@ -36,10 +36,11 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 * [DEF CON](https://defcon.org/) (Las Vegas, US), 5-8 August
 
 # September
-* Global Digital Collaboration (Geneva, CH), 7–9 September
+* [Hybrid Identity Protection Conference](https://www.hipconf.com/) (Phoenix, US), TBD September
+* [Global Digital Collaboration](https://globaldigitalcollaboration.org/_ (Geneva, CH), 7–9 September
 
 # October
-* Authenticate (TBD, US), 18-21 October
+* [Authenticate](https://authenticatecon.com/) (TBD, US), 18-21 October
 * [IIW](https://internetidentityworkshop.com/) (Mountain View, US), 19-21 October
 
 # November
