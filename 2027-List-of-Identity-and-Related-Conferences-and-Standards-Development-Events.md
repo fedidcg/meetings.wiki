@@ -20,6 +20,7 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 # May
 * [Safeguard](https://www.safeguardevent.com/) (Colorado Springs, US), 10-13 May
 * [EIC](https://www.kuppingercole.com/events/eic2027) (Berlin, DE), 11-14 May
+* [LisbonID](https://lid-event.com/) (Lisbon, PT), 25–26 May
 
 # June
 * [TNC27](https://tnc27.geant.org/) (Liège, BE), 7-11 June
