@@ -40,6 +40,7 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 
 # September
 * [Hybrid Identity Protection Conference](https://www.hipconf.com/) (Phoenix, US), TBD September
+* [Identity Week - US](https://www.terrapinn.com/exhibition/identity-week-america/index.stm) (Washington, DC, US), 1–2 September
 * [Global Digital Collaboration](https://globaldigitalcollaboration.org/) (Geneva, CH), 7–9 September
 
 # October
