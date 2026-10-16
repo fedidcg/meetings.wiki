@@ -8,6 +8,7 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 
 # March
 * [TIIME Unconference](https://tiime-unconference.eu/) (Karlsruhe, DE), 1-5 March
+* [Facilities & Campus ID Summit](https://id.ascentisgrp.com/) (Washington, DC, US), 3–4 March
 * [IETF 128](https://www.ietf.org/meeting/upcoming/) (Kuala Lumpur, MY), 6-12 March
 * [Gartner IAM Summit](https://www.gartner.com/en/conferences/emea/identity-access-management-uk) (London, UK), 8-9 March
 * [DID:UNCONF Africa](https://didunconf.africa/) (Stellenbosch, ZA), 16-18 March
