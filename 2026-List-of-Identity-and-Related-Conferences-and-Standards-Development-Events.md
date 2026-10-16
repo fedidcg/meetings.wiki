@@ -59,6 +59,7 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
   * [Identiverse DC](https://events.identiverse.com/washington-dc) (Washington, DC, US), 9-10 November
   * [Future Identity Festival - London](https://thefutureidentity.com/events/europe/fid-festival/) (London, UK), 9–10 November
   * [IETF 127](https://www.ietf.org/meeting/127/) (San Francisco, US), 14-20 November
+  * [SEDI Summit](https://www.sedisummit.com/) (Park City, US), 17–19 November
 
 # December 2026
   * [Gartner IAM US](https://www.gartner.com/en/conferences/na/identity-access-management-us) (Las Vegas, NV, US), 7-9 December
