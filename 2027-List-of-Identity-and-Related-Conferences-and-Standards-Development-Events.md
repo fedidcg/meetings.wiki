@@ -12,6 +12,7 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 * [IETF 128](https://www.ietf.org/meeting/upcoming/) (Kuala Lumpur, MY), 6-12 March
 * [Gartner IAM Summit](https://www.gartner.com/en/conferences/emea/identity-access-management-uk) (London, UK), 8-9 March
 * [DID:UNCONF Africa](https://didunconf.africa/) (Stellenbosch, ZA), 16-18 March
+* [Global Digital Public Infrastructure (DPI) Summit](https://globaldpisummit.org/) (Bali, ID), 23–25 March
 
 # April
 * [RSA Conference](https://www.rsaconference.com/usa) (San Francisco, US), 5-8 April
