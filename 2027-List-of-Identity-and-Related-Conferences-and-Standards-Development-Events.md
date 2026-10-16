@@ -29,6 +29,7 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 * [Europe Money 20/20](https://europe.money2020.com/) (Amsterdam, NL), 8–10 June
 * [Digital Identity unConference Europe - DICE](https://diceidentity.org/) (Copenhagen, DK), 8-10 June
 * [Identity Week Europe](https://www.terrapinn.com/exhibition/identity-week/index.stm) (Amsterdam, NL), 15-16 June
+* [ID4Africa](https://id4africaevents.com/) (Cape Town, ZA), 15–18 June
 * [Identiverse](https://identiverse.com) (Las Vegas, US), 28 June-1 July
 
 # July
