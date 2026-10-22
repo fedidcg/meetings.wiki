@@ -45,7 +45,7 @@ _Note: This list captures (mostly) multi-day, general (i.e., non-vendor) events.
 * [Global Digital Collaboration](https://globaldigitalcollaboration.org/) (Geneva, CH), 7–9 September
 
 # October
-* [Authenticate](https://authenticatecon.com/) (TBD, US), 18-21 October
+* [Authenticate](https://authenticatecon.com/) (San Antonio, US), 18-21 October
 * [IIW](https://internetidentityworkshop.com/) (Mountain View, US), 19-21 October
 
 # November
